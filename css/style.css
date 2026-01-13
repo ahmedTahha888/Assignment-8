@@ -1,0 +1,272 @@
+/* ! Start Global settings */
+
+:root {
+  --color-red-500: rgb(251, 44, 54);
+  --color-orange-50: rgb(255, 247, 237);
+  --color-orange-100: rgb(255, 237, 212);
+  --color-orange-200: rgb(255, 214, 167);
+  --color-orange-300: rgb(255, 184, 105);
+  --color-orange-500: rgb(255, 105, 0);
+  --color-orange-600: rgb(245, 73, 0);
+  --color-amber-50: rgb(255, 251, 235);
+  --color-amber-400: rgb(255, 185, 0);
+  --color-amber-600: rgb(225, 113, 0);
+  --color-yellow-50: rgb(254, 252, 232);
+  --color-green-100: rgb(220, 252, 231);
+  --color-green-600: rgb(0, 166, 62);
+  --color-green-700: rgb(0, 130, 53);
+  --color-blue-100: rgb(219, 234, 254);
+  --color-blue-500: rgb(43, 127, 255);
+  --color-blue-600: rgb(21, 93, 251);
+  --color-blue-700: rgb(20, 71, 230);
+  --color-pink-100: rgb(252, 231, 243);
+  --color-pink-600: rgb(230, 0, 118);
+  --color-gray-50: rgb(249, 250, 251);
+  --color-gray-200: rgb(229, 231, 235);
+  --color-gray-500: rgb(106, 114, 130);
+  --color-gray-600: rgb(74, 85, 101);
+  --color-gray-700: rgb(54, 65, 83);
+  --color-white: #fff;
+  --color-scrollbar-thumb: oklch(75% 0.15 35 / 0.3);
+  --color-scrollbar-thumb-hover: oklch(75% 0.15 35 / 0.5);
+}
+.color-gray-500 {
+  color: var(--color-gray-500);
+}
+.color-gray-600 {
+  color: var(--color-gray-600);
+}
+.color-gray-700 {
+  color: var(--color-gray-700);
+}
+.bg-gray-50 {
+  background-color: var(--color-gray-50);
+}
+.bg-gray-200 {
+  background-color: var(--color-gray-200);
+}
+
+.color-orange-500 {
+  color: var(--color-orange-500);
+}
+.color-orange-600 {
+  color: var(--color-ornage-600);
+}
+.bg-orange-50 {
+  background-color: var(--color-orange-50);
+}
+.bg-orange-100 {
+  background-color: var(--color-orange-100);
+}
+.bg-orange-500 {
+  background-color: var(--color-orange-500);
+}
+
+.color-blue-500 {
+  color: var(--color-blue-500);
+}
+.color-blue-600 {
+  color: var(--color-blue-600);
+}
+.color-blue-700 {
+  color: var(--color-blue-700);
+}
+.bg-blue-100 {
+  background-color: var(--color-blue-100);
+}
+
+.color-green-700 {
+  color: var(--color-green-700);
+}
+.bg-green-100 {
+  background-color: var(--color-green-100);
+}
+
+.color-red-500 {
+  color: var(--color-red-500);
+}
+
+/* ! End Global settings */
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 0 2px 2px var(--color-orange-500);
+}
+.navbar-nav {
+  --bs-nav-link-color: var(--bs-navbar-color);
+  --bs-nav-link-hover-color: var(--color-orange-600);
+  --bs-nav-link-disabled-color: var(--bs-navbar-disabled-color);
+}
+nav .nav-link:focus {
+  display: none;
+}
+
+#main {
+  background: linear-gradient(
+    to right,
+    var(--color-orange-50),
+    var(--color-yellow-50)
+  );
+}
+.warning {
+  background-color: var(--color-orange-100);
+  border-left: solid 5px var(--color-red-500);
+}
+.my-btn {
+  padding-block: 0.625rem;
+  background-color: var(--color-orange-100);
+  color: var(--color-orange-600);
+  border-radius: 0.75rem;
+}
+.my-btn:hover {
+  background-color: var(--color-orange-200);
+  color: var(--color-orange-600);
+}
+.object-cover {
+  object-fit: cover;
+}
+.spec {
+  @media screen and (max-width: 1024px) {
+    height: 400px;
+  }
+  @media screen and (min-width: 1025px) {
+    height: 100vh;
+  }
+}
+
+section .nav-underline .nav-link.active,
+.nav-underline .show > .nav-link {
+  color: var(--color-orange-500) !important;
+}
+section .nav-underline .nav-link {
+  color: var(--color-gray-500);
+}
+section .nav-underline .nav-link:hover {
+  color: var(--color-gray-700);
+  border-color: transparent;
+}
+
+.count {
+  display: flex;
+  padding: 0.3125rem;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  color: white;
+  background-color: var(--color-orange-500);
+  width: 20px;
+  height: 20px;
+}
+.fixed-height {
+  height: 500px;
+}
+
+.spec-h {
+  height: 300px;
+}
+
+#instructions .my-icon {
+  color: white;
+  width: 45px;
+  height: 45px;
+  background-color: var(--color-orange-500);
+  border-radius: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-bg {
+  width: 40px;
+  height: 40px;
+}
+.icon-bg-1 {
+  background-color: #ffd7d7;
+}
+.icon-bg-2 {
+  background-color: #d6eaff;
+}
+.icon-bg-3 {
+  background-color: #fff2d4;
+}
+.icon-bg-4 {
+  background-color: #ffe6e6;
+  color: #f32b2b;
+}
+.icon-bg-5 {
+  background-color: #d4edda;
+}
+.icon-bg-6 {
+  background-color: #f0d6ff;
+  color: purple;
+}
+
+#reviews .box {
+  border-left: 4px solid var(--color-orange-500);
+}
+
+.my-button {
+  transition: 0.2s;
+  font-weight: 600;
+  border: none;
+  background-image: linear-gradient(
+    to right,
+    var(--color-orange-500),
+    var(--color-red-500)
+  );
+}
+.my-button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 2px 1px var(--color-red-500);
+  background-image: linear-gradient(to right, rgb(243, 84, 35), red);
+}
+
+.my-toggle-icon:hover {
+  color: var(--color-orange-500);
+}
+.navbar {
+  --bs-navbar-toggler-border-color: transparent;
+  --bs-navbar-toggler-focus-width: 0;
+}
+
+/* ============ */
+
+/* ? Scroll styles */
+
+.fixed-height,
+.spec-h,
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: #f2c8c0 #fdeee9;
+}
+
+.fixed-height::-webkit-scrollbar,
+.spec-h::-webkit-scrollbar,
+.overflow-y-auto::-webkit-scrollbar {
+  width: 8px;
+}
+
+.fixed-height::-webkit-scrollbar-track,
+.spec-h::-webkit-scrollbar-track,
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: #fdeee9;
+  border-radius: 10px;
+}
+
+.fixed-height::-webkit-scrollbar-thumb,
+.spec-h::-webkit-scrollbar-thumb,
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background-color: #f2c8c0;
+  border-radius: 10px;
+}
+
+.fixed-height::-webkit-scrollbar-thumb:hover,
+.spec-h::-webkit-scrollbar-thumb:hover,
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background-color: #f0b7ae;
+}
+/* ? End Scroll Styles */
